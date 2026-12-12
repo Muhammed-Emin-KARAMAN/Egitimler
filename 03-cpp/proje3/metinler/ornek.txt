@@ -1,0 +1,5 @@
+Bilgisayar aglari gunumuzde iletisimin temelini olusturur. 
+Guvenli baglanti saglandiginda veri aktarimi kesintisiz ilerler!
+Peki, baglanti hizi nasil artirilir? Sunucular, yonlendiriciler ve protokoller... 
+Her biri farkli bir gorevi ustlenir. Sistem yonetimi dikkat ister ve baglanti guvenligi her 
+zaman oncelikli olmalidir.

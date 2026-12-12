@@ -1,0 +1,9 @@
+Şifreleme algoritmaları, günümüzde bilgi güvenliğinin temel taşlarından biridir!
+Örneğin; Atbash yöntemi, alfabedeki harflerin tersten eşleştirilmesi mantığına dayanır.
+Peki, Türkçe karakterler (ç, ğ, ı, i, ö, ş, ü) ve büyük harfler (Ç, Ğ, I, İ, Ö, Ş, Ü) nasıl işlenir?
+Doğru çalışan bir sistemde: noktalama işaretleri, boşluklar ve 2026 gibi sayılar hiç değişmeden korunmalıdır...
+
+Ağ güvenliği ve veri iletimi, modern yazılım sistemlerinin kesintisiz çalışmasını sağlar.
+Özellikle yüksek hacimli sunucularda, verilerin şifrelenerek aktarılması dış müdahalelere karşı güçlü bir kalkan oluşturur!
+İletişim protokolleri (TCP/IP, HTTPS) doğru yapılandırıldığında, bilgi kaybı yaşanır mı?
+Kesinlikle hayır; sistem yöneticileri 7/24 aktif izleme araçlarıyla olası açıkları anında tespit eder.

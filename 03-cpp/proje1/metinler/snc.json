@@ -1,0 +1,44 @@
+{
+     "Kume Birlesim": [
+          3,
+          4,
+          8,
+          10,
+          15,
+          17,
+          25,
+          33,
+          42,
+          60,
+          71,
+          99
+     ],
+     "Sure NanoSaniye": 11472.0
+}
+{
+     "Kume Kesisim": [
+          3,
+          4,
+          8,
+          42
+     ],
+     "Sure NanoSaniye": 7535.0
+}
+{
+     "Kume Fark": [
+          10,
+          17,
+          25,
+          99
+     ],
+     "Sure NanoSaniye": 5601.0
+}
+{
+     "Kume Fark": [
+          15,
+          33,
+          60,
+          71
+     ],
+     "Sure NanoSaniye": 5550.0
+}

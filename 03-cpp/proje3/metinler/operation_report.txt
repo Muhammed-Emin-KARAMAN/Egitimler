@@ -1,0 +1,9 @@
+Cumle sayisi: 6
+Kelime sayisi: 39
+Ortalama Kelime uzunlugu: 7.07692
+En cok kullanilan kelime: baglanti Kullanilma adedi: 3
+Aranan Kelime: bir Bulunma sayisi: 1
+Degistirilen Kelime Sayisi: 1
+Analiz Suresi: 91265 ns
+Aranma Suresi: 5430 ns
+Degistirme Suresi: 263475 ns

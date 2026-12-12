@@ -1,0 +1,8 @@
+Islem turu: Sifreleme
+Girilen dosya: metinler/metin.txt
+Cikan dosya: metinler/sifreli.txt
+Yapilma suresi: 60294 ns
+Islem turu: Sifre Cozme
+Girilen dosya: metinler/sifreli.txt
+Cikan dosya: metinler/sifrecoz.txt
+Yapilma suresi: 69070 ns
