@@ -2,16 +2,15 @@
 
 using namespace std;
 
-void degerDegistir(int *ptr) {
-    *ptr = 20;
-    cout << "Fonksiyon Icindeki Deger: " << *ptr << endl;
+void degerDegistir(int *p) {
+    *p=20;
+    cout<<"Fonksiyon ici: "<<*p<<endl;
 }
 
 int main() {
-    int a = 10;
-    cout << "a'nin degeri: " << a << endl;
+    int a=10;
+    cout<<"a: "<<a<<endl;
     degerDegistir(&a);
-    cout << "a'nin yeni degeri: " << a << endl;
-
+    cout<<"Yeni a: "<<a<<endl;
     return 0;
 }

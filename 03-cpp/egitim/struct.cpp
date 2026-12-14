@@ -2,18 +2,17 @@
 
 using namespace std;
 
-struct Employee {
+struct CALISAN {
     int id;
-    string name;
-    string department;
+    string ad;
+    string bolum;
 };
 
 int main() {
-    Employee employee1 = {1, "Muhammed Emin", "Yazilim"};
+    CALISAN cal1={12, "Emin", "Bilisim"};
 
-    cout << employee1.name << endl;
-    employee1.name = "Muhammed_emin karaman";
-    cout << employee1.name << endl;
-
+    cout<<cal1.ad<<endl;
+    cal1.ad="Muhammed Emin";
+    cout<<cal1.ad<<endl;
     return 0;
 }

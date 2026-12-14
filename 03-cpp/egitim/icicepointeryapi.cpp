@@ -2,34 +2,29 @@
 
 using namespace std;
 
-struct Address {
-    string cityName;
-    int No;
+struct ADRES {
+    string sehir;
+    int no;
 };
 
-struct Employee {
+struct CALISAN {
     int id;
-    string name;
-    string department;
-    Address *address;
+    string ad;
+    string bolum;
+    ADRES *adres;
 };
 
 int main() {
-    Employee employee;
-    employee.id = 12;
-    employee.name = "Muhamme Emin";
-    employee.department = "Yazilim";
+    CALISAN cal;
+    cal.id=12;
+    cal.ad="Emin";
+    cal.bolum="Bilisim";
 
-    Address address = {"Kocaeli", 41};
-    employee.address = &address;
+    ADRES adres={"Kocaeli", 41};
+    cal.adres=&adres;
 
-    Employee *p = &employee;
-    cout << p->id<<endl;
-    cout << p->name<<endl;
-    cout<< p->department<<endl;
+    CALISAN *p=&cal;
 
-    cout << p->address->cityName << endl;
-    cout << p->address->No << endl;
-
+    cout<<p->adres->sehir<<"\n"<<p->adres->no<<endl;
     return 0;
 }

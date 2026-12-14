@@ -2,13 +2,12 @@
 
 using namespace std;
 
-int top(int a, int b, int c) {
+int topla(int a, int b, int c) {
     return a + b + c;
 }
 
 int main() {
-    int a = top(1, 2, 3);
-    cout << "a: " << a << endl;
-
+    int sonuc=topla(1, 2, 3);
+    cout<<"Sonuc: "<<sonuc<<endl;
     return 0;
 }

@@ -2,20 +2,19 @@
 
 using namespace std;
 
-void factoriyel(int sayi) {
-    int faktoriyel = 1;
-    for (int i = 2; i <= sayi; i++) {
-        faktoriyel *= i;
+void fakBul(int sayi) {
+    int fak=1;
+    for (int i=2; i <= sayi; i++) {
+        fak*=i;
     }
-    cout << "Faktoriyel: " << faktoriyel << endl;
+    cout<<"Faktoriyel: "<<fak<<endl;
 }
 
 int main() {
     int sayi;
-    cout << "Sayiyi Giriniz: ";
+    cout<<"Sayi: ";
     cin >> sayi;
 
-    factoriyel(sayi);
-
+    fakBul(sayi);
     return 0;
 }

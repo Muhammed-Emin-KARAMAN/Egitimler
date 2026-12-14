@@ -3,36 +3,35 @@
 using namespace std;
 
 int main() {
-    string sys_username = "muhammed_emin";
-    string sys_password = "123456";
-    string username, password;
-    int giris_hakki = 3;
+    string sysAd="emin";
+    string sysSifre="12345";
+    string ad, sifre;
+    int hak=3;
 
     while (true) {
-        cout << "Kullanici Adi: ";
-        cin >> username;
-        cout << "Parola: ";
-        cin >> password;
+        cout<<"Kullanici Adi: ";
+        cin >> ad;
+        cout<<"Parola: ";
+        cin >> sifre;
 
-        if (sys_username == username && sys_password == password) {
-            cout << "Hosgeldiniz..." << endl;
+        if (sysAd == ad && sysSifre == sifre) {
+            cout<<"Hosgeldiniz..."<<endl;
             break;
-        } else if (sys_username != username && sys_password == password) {
-            cout << "Kullanici Adi Hatali..." << endl;
-            giris_hakki--;
-        } else if (sys_username == username && sys_password != password) {
-            cout << "Parola Hatali..." << endl;
-            giris_hakki--;
+        } else if (sysAd != ad && sysSifre == sifre) {
+            cout<<"Kullanici Adi Hatali..."<<endl;
+            hak--;
+        } else if (sysAd == ad && sysSifre != sifre) {
+            cout<<"Parola Hatali..."<<endl;
+            hak--;
         } else {
-            cout << "Kullanici Adi ve Parola Hatali..." << endl;
-            giris_hakki--;
+            cout<<"Kullanici Adi ve Parola Hatali..."<<endl;
+            hak--;
         }
 
-        if (giris_hakki == 0) {
-            cout << "Giris Hakkiniz Bitti..." << endl;
+        if (hak == 0) {
+            cout<<"Giris Hakkiniz Bitti..."<<endl;
             break;
         }
     }
-
     return 0;
 }

@@ -2,19 +2,16 @@
 
 using namespace std;
 
-struct Employee {
+struct CALISAN {
     int id;
-    string name;
-    string department;
+    string ad;
+    string bolum;
 };
 
 int main() {
-    Employee employee1 = {112, "Muhammed Emin","Yazilim"};
-    Employee *p = &employee1;
+    CALISAN cal1={12, "Emin", "Bilisim"};
+    CALISAN *p=&cal1;
 
-    cout << p->id<<endl;
-    cout << employee1.name << endl;
-    cout << p->department << endl;
-
+    cout<<cal1.ad<<"\n"<<p->bolum<<endl;
     return 0;
 }

@@ -2,24 +2,26 @@
 
 using namespace std;
 
-struct Employee {
+struct CALISAN {
     int id;
-    string name;
-    string department;
+    string ad;
+    string bolum;
 };
 
-void elemangoster(Employee *employee) {
-    employee->id = 30;
-    cout << "Id: " << employee->id << endl;
-    cout << "Isim: " << employee->name << endl;
-    cout << "Departman: " << employee->department << endl;
+void goster(CALISAN *p) {
+    p->id=30;
+    cout<<"Id: "<<p->id<<"\nAd: "<<p->ad<<"\nBolum: "<<p->bolum<<endl;
+}
+
+void calisanGoster(CALISAN cal) {
+    cal.id=30;
+    cout<<"Id: "<<cal.id<<"\nAd: "<<cal.ad<<"\nBolum: "<<cal.bolum<<endl;
 }
 
 int main() {
-    Employee employee1 = {212, "Muhammed Emin Karaman","Yazilim"};
+    CALISAN cal1={12, "Emin", "Bilisim"};
 
-    elemangoster(&employee1);
-    cout << employee1.id << endl;
-
+    goster(&cal1);
+    cout<<cal1.id<<endl;
     return 0;
 }
