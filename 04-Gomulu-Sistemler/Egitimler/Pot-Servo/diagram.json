@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": -12.6, "left": 348.4, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -18.6, "left": -19.8, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -30.1, "left": 374.2, "attrs": {} },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": -106.6,
+      "left": 481.8,
+      "rotate": 270,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "uno:5V", "bb1:bp.1", "red", [ "v28.7", "h186.2", "v-28.8" ] ],
+    [ "uno:GND.2", "bb1:bn.1", "black", [ "v19.1", "h3.9" ] ],
+    [ "bb1:bn.3", "bb1:4t.e", "black", [ "v0" ] ],
+    [ "bb1:5t.e", "bb1:5b.f", "blue", [ "v0" ] ],
+    [ "bb1:5b.j", "uno:A5", "blue", [ "v9.6", "h-144", "v19.2" ] ],
+    [ "bb1:1t.a", "uno:3", "gray", [ "v-96", "h-48" ] ],
+    [ "servo1:GND", "bb1:20t.a", "", [ "$bb" ] ],
+    [ "servo1:V+", "bb1:21t.a", "", [ "$bb" ] ],
+    [ "servo1:PWM", "bb1:22t.a", "", [ "$bb" ] ],
+    [ "bb1:bp.5", "bb1:6t.e", "red", [ "v0" ] ],
+    [ "bb1:bp.18", "bb1:21t.e", "red", [ "v0" ] ],
+    [ "bb1:1t.c", "bb1:22t.c", "gray", [ "v0" ] ],
+    [ "bb1:20t.e", "bb1:bn.16", "black", [ "v0" ] ],
+    [ "pot1:GND", "bb1:4t.a", "", [ "$bb" ] ],
+    [ "pot1:SIG", "bb1:5t.a", "", [ "$bb" ] ],
+    [ "pot1:VCC", "bb1:6t.a", "", [ "$bb" ] ]
+  ],
+  "dependencies": {}
+}

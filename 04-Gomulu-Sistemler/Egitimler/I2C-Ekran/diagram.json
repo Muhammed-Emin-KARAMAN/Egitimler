@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": -195, "left": -947.6, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -210.6, "left": -1267.8, "attrs": {} },
+    {
+      "type": "wokwi-lcd2004",
+      "id": "lcd1",
+      "top": -80,
+      "left": -570.4,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd2",
+      "top": -243.2,
+      "left": -551.2,
+      "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -174.1, "left": -1152.2, "attrs": {} },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": 70.34,
+      "left": -921.37,
+      "attrs": { "i2cAddress": "0x3c" }
+    }
+  ],
+  "connections": [
+    [ "uno:5V", "bb1:bp.1", "red", [ "v19.1", "h176.6", "v-9.6" ] ],
+    [ "uno:GND.2", "bb1:bn.1", "black", [ "v28.7", "h-5.7" ] ],
+    [ "uno:A4", "bb1:1b.j", "magenta", [ "v-9.7", "h100.2" ] ],
+    [ "uno:A5", "bb1:2b.j", "purple", [ "v-0.1", "h100.3" ] ],
+    [ "bb1:2b.i", "bb1:5b.i", "purple", [ "v0" ] ],
+    [ "bb1:1b.h", "bb1:6b.h", "magenta", [ "v0" ] ],
+    [ "bb1:bp.25", "bb1:30b.j", "red", [ "v0" ] ],
+    [ "bb1:bn.24", "bb1:29b.j", "black", [ "v0" ] ],
+    [ "bb1:29b.g", "lcd1:GND", "black", [ "v0" ] ],
+    [ "bb1:30b.h", "lcd1:VCC", "red", [ "v0", "h105.6" ] ],
+    [ "bb1:30b.f", "lcd2:VCC", "red", [ "v-86.4", "h57.6", "v-9.6" ] ],
+    [ "bb1:29b.f", "lcd2:GND", "black", [ "v-76.8", "h76.8", "v-57.6" ] ],
+    [ "bb1:6b.f", "bb1:6t.e", "magenta", [ "v0" ] ],
+    [ "bb1:5b.f", "bb1:5t.e", "purple", [ "v0" ] ],
+    [ "pot1:VCC", "bb1:bp.6", "red", [ "v-28.8", "h200.8" ] ],
+    [ "pot1:GND", "bb1:bn.7", "black", [ "v-19.2", "h96" ] ],
+    [ "pot1:SIG", "uno:A3", "green", [ "v0" ] ],
+    [ "bb1:bn.6", "oled1:GND", "black", [ "v0" ] ],
+    [ "bb1:bp.4", "oled1:VCC", "red", [ "v0" ] ],
+    [ "bb1:6t.a", "lcd2:SDA", "magenta", [ "v0" ] ],
+    [ "bb1:5t.a", "lcd2:SCL", "purple", [ "v0" ] ],
+    [ "lcd1:SDA", "bb1:6b.j", "magenta", [ "h0" ] ],
+    [ "lcd1:SCL", "bb1:5b.j", "purple", [ "h0" ] ],
+    [ "oled1:SDA", "bb1:6b.i", "magenta", [ "v0" ] ],
+    [ "oled1:SCL", "bb1:5b.h", "purple", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
